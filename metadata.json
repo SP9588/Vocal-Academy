@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Bollywood Vocal Academy",
+  "description": "Learn Hindi \u0026 Bollywood Singing Live with Santosh Mahant",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

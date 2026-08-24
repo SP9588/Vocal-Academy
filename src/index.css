@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-gold-50: #fdfaf2;
+  --color-gold-100: #f9f2dd;
+  --color-gold-200: #f2e3bc;
+  --color-gold-300: #e7ce92;
+  --color-gold-400: #dbb367;
+  --color-gold-500: #c5a043;
+  --color-gold-600: #a98332;
+  --color-gold-700: #886526;
+  --color-gold-800: #66491e;
+  --color-gold-900: #443015;
+  --color-luxury-black: #080808;
+  --color-luxury-gray: #121212;
+  --color-luxury-card: #1a1a1a;
+}
+
+@layer base {
+  body {
+    background-color: #080808;
+    color: #f3f4f6;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom premium styles */
+.gold-text-gradient {
+  background: linear-gradient(135deg, #f2e3bc 0%, #dbb367 50%, #a98332 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(to right, #dbb367, #a98332) 1;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #dbb367;
+}
+
+/* Hide scrollbars for clean horizontal scrolling tab bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
+  touch-action: manipulation;
+}

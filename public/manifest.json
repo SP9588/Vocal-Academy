@@ -1,0 +1,22 @@
+{
+  "short_name": "BVA",
+  "name": "Bollywood Vocal Academy",
+  "description": "Learn Hindi & Bollywood Singing Live with Coach Santosh Mahant",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0d0d0d",
+  "theme_color": "#0d0d0d",
+  "display": "standalone",
+  "orientation": "portrait"
+}
